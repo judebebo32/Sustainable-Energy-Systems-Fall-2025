@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="560" viewBox="0 0 1600 560">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f2240"/><stop offset="1" stop-color="#1c3a63"/></linearGradient><linearGradient id="f" gradientUnits="userSpaceOnUse" x1="960" y1="0" x2="1250" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity="1"/></linearGradient><mask id="m"><rect width="1600" height="560" fill="url(#f)"/></mask></defs>
+<rect width="1600" height="560" fill="url(#g)"/>
+<path mask="url(#m)" d="M960,150 C1150,150 1250,120 1600,120" stroke="#d9731f" stroke-width="22" fill="none" opacity="0.55"/>
+<path mask="url(#m)" d="M960,198 C1150,198 1250,190 1600,190" stroke="#e8a33d" stroke-width="25" fill="none" opacity="0.55"/>
+<path mask="url(#m)" d="M960,246 C1150,246 1250,260 1600,260" stroke="#5fa8d3" stroke-width="28" fill="none" opacity="0.55"/>
+<path mask="url(#m)" d="M960,294 C1150,294 1250,330 1600,330" stroke="#7cc39b" stroke-width="31" fill="none" opacity="0.55"/>
+<path mask="url(#m)" d="M960,342 C1150,342 1250,400 1600,400" stroke="#9aa9c7" stroke-width="34" fill="none" opacity="0.55"/>
+<circle cx="1420" cy="110" r="46" fill="#f2b441" opacity="0.9"/>
+<line x1="1480" y1="110" x2="1500" y2="110" stroke="#f2b441" stroke-width="5" stroke-linecap="round"/>
+<line x1="1472" y1="140" x2="1489" y2="150" stroke="#f2b441" stroke-width="5" stroke-linecap="round"/>
+<line x1="1450" y1="162" x2="1460" y2="179" stroke="#f2b441" stroke-width="5" stroke-linecap="round"/>
+<line x1="1420" y1="170" x2="1420" y2="190" stroke="#f2b441" stroke-width="5" stroke-linecap="round"/>
+<line x1="1390" y1="162" x2="1380" y2="179" stroke="#f2b441" stroke-width="5" stroke-linecap="round"/>
+<line x1="1368" y1="140" x2="1351" y2="150" stroke="#f2b441" stroke-width="5" stroke-linecap="round"/>
+<line x1="1360" y1="110" x2="1340" y2="110" stroke="#f2b441" stroke-width="5" stroke-linecap="round"/>
+<line x1="1368" y1="80" x2="1351" y2="70" stroke="#f2b441" stroke-width="5" stroke-linecap="round"/>
+<line x1="1390" y1="58" x2="1380" y2="41" stroke="#f2b441" stroke-width="5" stroke-linecap="round"/>
+<line x1="1420" y1="50" x2="1420" y2="30" stroke="#f2b441" stroke-width="5" stroke-linecap="round"/>
+<line x1="1450" y1="58" x2="1460" y2="41" stroke="#f2b441" stroke-width="5" stroke-linecap="round"/>
+<line x1="1472" y1="80" x2="1489" y2="70" stroke="#f2b441" stroke-width="5" stroke-linecap="round"/>
+<polygon points="1074,520 1086,520 1082,270 1078,270" fill="#e8eef7"/>
+<line x1="1080" y1="270" x2="1183" y2="288" stroke="#e8eef7" stroke-width="7" stroke-linecap="round"/>
+<line x1="1080" y1="270" x2="1013" y2="350" stroke="#e8eef7" stroke-width="7" stroke-linecap="round"/>
+<line x1="1080" y1="270" x2="1044" y2="171" stroke="#e8eef7" stroke-width="7" stroke-linecap="round"/>
+<circle cx="1080" cy="270" r="8" fill="#e8eef7"/>
+<polygon points="1224,520 1236,520 1232,320 1228,320" fill="#e8eef7"/>
+<line x1="1230" y1="320" x2="1294" y2="374" stroke="#e8eef7" stroke-width="7" stroke-linecap="round"/>
+<line x1="1230" y1="320" x2="1151" y2="349" stroke="#e8eef7" stroke-width="7" stroke-linecap="round"/>
+<line x1="1230" y1="320" x2="1245" y2="237" stroke="#e8eef7" stroke-width="7" stroke-linecap="round"/>
+<circle cx="1230" cy="320" r="8" fill="#e8eef7"/>
+<polygon points="1344,520 1356,520 1352,240 1348,240" fill="#e8eef7"/>
+<line x1="1350" y1="240" x2="1380" y2="354" stroke="#e8eef7" stroke-width="7" stroke-linecap="round"/>
+<line x1="1350" y1="240" x2="1236" y2="210" stroke="#e8eef7" stroke-width="7" stroke-linecap="round"/>
+<line x1="1350" y1="240" x2="1433" y2="157" stroke="#e8eef7" stroke-width="7" stroke-linecap="round"/>
+<circle cx="1350" cy="240" r="8" fill="#e8eef7"/>
+<polygon points="1440,520 1470,520 1480,470 1450,470" fill="#3d6fa8" stroke="#a9c4e6" stroke-width="2"/>
+<polygon points="1476,520 1506,520 1516,470 1486,470" fill="#3d6fa8" stroke="#a9c4e6" stroke-width="2"/>
+<polygon points="1512,520 1542,520 1552,470 1522,470" fill="#3d6fa8" stroke="#a9c4e6" stroke-width="2"/>
+<polygon points="1548,520 1578,520 1588,470 1558,470" fill="#3d6fa8" stroke="#a9c4e6" stroke-width="2"/>
+<rect x="0" y="520" width="1600" height="40" fill="#0b1a31"/>
+<rect x="0" y="514" width="1600" height="6" fill="#d9731f"/>
+<text x="70" y="150" font-family="Helvetica,Arial,sans-serif" font-size="28" font-weight="700" fill="#e8a33d" letter-spacing="3">CHEG 470/670 · FALL 2025</text>
+<text x="70" y="235" font-family="Helvetica,Arial,sans-serif" font-size="72" font-weight="700" fill="#ffffff">Sustainable</text>
+<text x="70" y="315" font-family="Helvetica,Arial,sans-serif" font-size="72" font-weight="700" fill="#ffffff">Energy Systems</text>
+<text x="72" y="375" font-family="Helvetica,Arial,sans-serif" font-size="26" fill="#c9d4e6">Energy economics · Fossil &amp; renewable supply · LCA · Decarbonization</text>
+<text x="72" y="440" font-family="Helvetica,Arial,sans-serif" font-size="24" fill="#9fb0cc">Prof. Jude Okolie · Bucknell University</text>
+</svg>

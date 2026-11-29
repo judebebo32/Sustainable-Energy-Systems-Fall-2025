@@ -1,0 +1,11 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: "CHEG 470/670: Sustainable Energy Systems"
+  structure:
+    - type: space
+      key: space-cheg470-course-book
+      title: CHEG 470/670 Course Book
+      path: course
+      default: true
+      content:
+        directory: ./
