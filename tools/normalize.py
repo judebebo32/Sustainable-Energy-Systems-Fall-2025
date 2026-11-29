@@ -22,7 +22,7 @@ def cover(doc, title, kind, module):
     p.insert_textbox(fitz.Rect(54, 225, W - 54, 260),
                      "Energy fundamentals · Energy economics · Fossil & renewable supply · LCA · Decarbonization",
                      fontsize=11, fontname="helv", color=(0.85, 0.88, 0.95))
-    p.insert_textbox(fitz.Rect(54, 360, W - 54, 380), kind.upper(),
+    p.insert_textbox(fitz.Rect(54, 352, W - 54, 382), kind.upper(),
                      fontsize=12, fontname="hebo", color=ACCENT)
     p.insert_textbox(fitz.Rect(54, 385, W - 54, 470), title,
                      fontsize=24, fontname="hebo", color=NAVY)
