@@ -37,7 +37,7 @@ WEEKS = [
            "Discuss plausible future energy scenarios for the United States."],
       files=[("wk02_lecture.pdf", "Lecture: Introduction to sustainable energy systems", "Lecture"),
              ("wk02_systems.pdf", "Systems thinking case studies (team activity)", "Activity"),
-             ("quiz1.pdf", "Quiz 1: Before the Flood and energy literacy", "Quiz")],
+             ("quiz1_noans.pdf", "Quiz 1: Before the Flood and energy literacy", "Quiz")],
       videos=[("mvOTaytRPmE", "Energy Literacy Essential Principle #1 (U.S. DOE)"),
               ("4lrKZDaIFo0", "Energy Literacy Essential Principle #2 (U.S. DOE)"),
               ("InDvrG-8qOc", "Systems Thinking Explained (IDEO U)")]),
@@ -54,7 +54,7 @@ WEEKS = [
       files=[("wk03_workbook.pdf", "Workbook: Energy economics, Part A", "Workbook"),
              ("wk03_depreciation.pdf", "Depreciation methods and Excel formulas", "Handout"),
              ("wk04_workbook.pdf", "Workbook: Energy return on investment and energy accounting", "Workbook"),
-             ("quiz2.pdf", "Quiz 2: Energy economics", "Quiz")],
+             ("quiz2_noans.pdf", "Quiz 2: Energy economics", "Quiz")],
       videos=[("cy4PiY5ERTI", "Time Value of Money: present value vs future value"),
               ("N-lN5xORIwc", "Net Present Value (NPV) explained"),
               ("UjJKJp_CHgI", "What is LCOE (Levelized Cost of Energy)?"),
@@ -77,7 +77,7 @@ WEEKS = [
            "Distinguish conventional from unconventional resources and explain hydraulic fracturing.",
            "Evaluate fossil and renewable options using economic and ethical criteria."],
       files=[("wk06_conv_unconv.pdf", "Lecture: Conventional and unconventional energy sources", "Lecture"),
-             ("quiz3.pdf", "Quiz: Conventional and unconventional fossil fuels", "Quiz"),
+             ("quiz3_noans.pdf", "Quiz: Conventional and unconventional fossil fuels", "Quiz"),
              ("wk06_case1.pdf", "Case study 1: Marcellus shale gas vs. wind + battery storage", "Case study"),
              ("wk06_case2.pdf", "Case study 2: Gas peaker vs. solar PV + battery", "Case study"),
              ("wk06_case3.pdf", "Case study 3: Enhanced geothermal vs. natural gas with CCS", "Case study"),
@@ -102,7 +102,7 @@ WEEKS = [
            "Compare grid-scale storage options (batteries, pumped hydro, gravity) by cost and role.",
            "Describe biomass conversion routes and assess biomass as a low-carbon fuel."],
       files=[("wk08_renewables.pdf", "Lecture: Renewable energy technologies (wind and solar)", "Lecture"),
-             ("quiz4.pdf", "Quiz: Wind and biomass energy", "Quiz")],
+             ("quiz4_noans.pdf", "Quiz: Wind and biomass energy", "Quiz")],
       videos=[("xy9nj94xvKA", "How do wind turbines work? (TED-Ed)"),
               ("DILJJwsFl3w", "How does a wind turbine work? (ACCIONA)"),
               ("UVAXkzCVd2s", "Grid-scale battery storage explained"),
@@ -218,7 +218,7 @@ for title, kinds, weeks in groups:
                 if title != "Quizzes" and kind == "Quiz": continue
                 if m["n"] == 10: continue
                 P.append(f'{{% file src="{A}/{o}" %}}\n{label} ({wk(m)})\n{{% endfile %}}\n')
-P.append("*Quizzes include answer keys with short explanations, so you can use them for self-study.*")
+P.append("*Quizzes are posted as questions only. Answers are discussed in class.*")
 w("projects-and-assessments.md", "\n".join(P))
 
 w("course-information/syllabus.md", f"""

@@ -69,4 +69,4 @@ Quiz: Conventional and unconventional fossil fuels (Week 6)
 Quiz: Wind and biomass energy (Week 8–9)
 {% endfile %}
 
-*Quizzes include answer keys with short explanations, so you can use them for self-study.*
+*Quizzes are posted as questions only. Answers are discussed in class.*
